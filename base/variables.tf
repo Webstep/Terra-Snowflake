@@ -450,6 +450,7 @@ variable "snowflake_streamlit_spcs_apps" {
      query_warehouse   = string                # warehouse the service uses for queries
      port              = optional(number, 8501)
      egress_hosts      = optional(list(string), [])  # e.g. ["pypi.org:443"]
+     usage_role        = optional(string)            # role (e.g. created by AAD_PROVISIONER) granted the APP_USER service role; 1:1 with the app
    }))
    default = []
 }
