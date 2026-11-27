@@ -63,7 +63,7 @@ resource "snowflake_service" "streamlit" {
   name            = "STREAMLIT_${each.key}"
   database        = each.value.database
   schema          = each.value.schema
-  in_compute_pool = snowflake_compute_pool.streamlit[each.key].fully_qualified_name
+  compute_pool = snowflake_compute_pool.streamlit[each.key].fully_qualified_name
   query_warehouse = each.value.query_warehouse
   auto_resume     = true
   external_access_integrations = (
