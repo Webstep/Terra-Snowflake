@@ -443,8 +443,9 @@ variable "snowflake_streamlit_spcs_apps" {
      name              = string                # unique app name, used in resource names (STREAMLIT_<name>_...)
      database          = string                # database for image repo, service and network rule
      schema            = string                # schema for the same objects
-     image             = string                # image path inside repo: <image>:<tag>
+     #image             = string                # image path inside repo: <image>:<tag>
      instance_family   = string                # compute pool instance family, e.g. CPU_X64_XS
+     main_file         = string                # main file, e.g. app.py
      max_nodes         = optional(number, 1)
      auto_suspend_secs = optional(number, 300)
      query_warehouse   = string                # warehouse the service uses for queries
